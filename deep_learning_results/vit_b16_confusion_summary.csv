@@ -1,0 +1,2 @@
+Model,Imagini test,Predicții corecte,Predicții greșite,Accuracy (%)
+ViT-B/16,3087,2885,202,93.46

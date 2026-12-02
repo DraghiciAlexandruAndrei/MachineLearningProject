@@ -1,0 +1,2 @@
+Model,Imagini test,Predicții corecte,Predicții greșite,Accuracy (%)
+MobileNetV2,3087,2512,575,81.37
